@@ -26,9 +26,6 @@
 
 <br><br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=herick721&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=herick721&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="top languages" />
-
 <img src="https://streak-stats.demolab.com/?user=herick721&theme=tokyonight&hide_border=true" alt="streak stats" />
 
 </div>
